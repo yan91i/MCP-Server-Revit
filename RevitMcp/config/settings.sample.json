@@ -1,0 +1,16 @@
+{
+  "SettingsVersion": 2,
+  "Port": 8765,
+  "PortSearchRange": 10,
+  "AutoStart": true,
+  "EnableReflectionApi": true,
+  "EnableCSharpScript": false,
+  "AuthToken": "",
+  "AllowedOrigins": [],
+  "DefaultLimit": 200,
+  "TimeoutSeconds": 120,
+  "MaxResultKB": 256,
+  "MaxRequestMB": 10,
+  "HandleCapacity": 5000,
+  "SwallowWarnings": true
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "revit": {
+      "command": "node",
+      "args": ["C:\\Dev\\RevitMcp\\bridge\\revit-mcp-stdio.js", "http://localhost:8765/mcp"],
+      "env": { "REVIT_MCP_TOKEN": "" }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <Platforms>x64</Platforms>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>RevitMcp</AssemblyName>
+    <RootNamespace>RevitMcp</RootNamespace>
+    <Version>1.1.1</Version>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <!-- Change if Revit is installed elsewhere, or pass /p:RevitInstallDir=... -->
+    <RevitInstallDir Condition="'$(RevitInstallDir)'==''">C:\Program Files\Autodesk\Revit 2026</RevitInstallDir>
+    <RevitAddinsDir>$(AppData)\Autodesk\Revit\Addins\2026</RevitAddinsDir>
+    <!-- Fixed output folder used by deploy.bat: src\RevitMcp\bin\<Configuration>\ -->
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <!-- Building does NOT deploy. Run deploy.bat, or build with /p:DeployAfterBuild=true -->
+    <DeployAfterBuild Condition="'$(DeployAfterBuild)'==''">false</DeployAfterBuild>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Only loaded when csharp_execute is enabled and called (see Tools/ScriptTools.cs). -->
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp.Scripting" Version="4.8.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="RevitAPI">
+      <HintPath>..\..\..\..\..\Program Files\Autodesk\Revit 2026\RevitAPI.dll</HintPath>
+    </Reference>
+    <Reference Include="RevitAPIUI">
+      <HintPath>..\..\..\..\..\Program Files\Autodesk\Revit 2026\RevitAPIUI.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="RevitMcp.addin" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <!-- Deploy to the per-user Revit 2026 add-ins folder after build.
+       If Revit is running the DLL is locked: the copy is skipped with a warning instead of failing the build. -->
+  <Target Name="DeployToRevit" AfterTargets="Build" Condition="'$(DeployAfterBuild)'=='true'">
+    <ItemGroup>
+      <DeployFiles Include="$(OutDir)**\*.*" Exclude="$(OutDir)**\*.addin" />
+    </ItemGroup>
+    <Copy SourceFiles="$(ProjectDir)RevitMcp.addin" DestinationFolder="$(RevitAddinsDir)" SkipUnchangedFiles="true" ContinueOnError="WarnAndContinue" />
+    <Copy SourceFiles="@(DeployFiles)" DestinationFiles="@(DeployFiles->'$(RevitAddinsDir)\RevitMcp\%(RecursiveDir)%(Filename)%(Extension)')" SkipUnchangedFiles="true" ContinueOnError="WarnAndContinue" />
+    <Message Importance="high" Text="RevitMcp deployed to $(RevitAddinsDir) (close Revit first if files were locked)." />
+  </Target>
+</Project>

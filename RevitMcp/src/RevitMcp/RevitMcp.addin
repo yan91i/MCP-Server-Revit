@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>Revit MCP Server</Name>
+    <Assembly>RevitMcp\RevitMcp.dll</Assembly>
+    <AddInId>7D3C9A51-2B6E-4C1F-9E0A-5B8D2F4A6C11</AddInId>
+    <FullClassName>RevitMcp.App</FullClassName>
+    <VendorId>RMCP</VendorId>
+    <VendorDescription>Revit MCP Server - Model Context Protocol bridge for the Revit 2026 API</VendorDescription>
+  </AddIn>
+</RevitAddIns>

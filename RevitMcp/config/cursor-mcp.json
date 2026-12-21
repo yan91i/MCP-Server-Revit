@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "revit": {
+      "url": "http://localhost:8765/mcp"
+    }
+  }
+}

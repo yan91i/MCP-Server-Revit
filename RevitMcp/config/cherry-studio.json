@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "revit": {
+      "type": "streamableHttp",
+      "baseUrl": "http://localhost:8765/mcp",
+      "headers": {}
+    }
+  }
+}
