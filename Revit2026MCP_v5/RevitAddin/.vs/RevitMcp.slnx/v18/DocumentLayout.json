@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Users\\LI_Y1\\Downloads\\Revit2026MCP_v5_Source\\Revit2026MCP_v5\\RevitAddin\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{94F18D26-A2F9-81BF-9BB5-F80021CE6AFE}|RevitMcp.csproj|d:\\users\\li_y1\\downloads\\revit2026mcp_v5_source\\revit2026mcp_v5\\revitaddin\\requesthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94F18D26-A2F9-81BF-9BB5-F80021CE6AFE}|RevitMcp.csproj|solutionrelative:requesthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RequestHandler.cs",
+              "DocumentMoniker": "D:\\Users\\LI_Y1\\Downloads\\Revit2026MCP_v5_Source\\Revit2026MCP_v5\\RevitAddin\\RequestHandler.cs",
+              "RelativeDocumentMoniker": "RequestHandler.cs",
+              "ToolTip": "D:\\Users\\LI_Y1\\Downloads\\Revit2026MCP_v5_Source\\Revit2026MCP_v5\\RevitAddin\\RequestHandler.cs",
+              "RelativeToolTip": "RequestHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T05:48:37.17Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

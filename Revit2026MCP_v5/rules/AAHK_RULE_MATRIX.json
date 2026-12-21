@@ -1,0 +1,16 @@
+{
+ "sourceVersions":["Annex A - BIM Standard 20260413","Annex C Part2 - BIM Checklists 20260413","BIM Specification Construction V6 20260420"],
+ "automated":[
+  {"id":"B2.1","description":"Model filename characters and six fields","source":"Annex C BIM Model B2.1; Annex A 5.1"},
+  {"id":"B3.1-b","description":"Metric display length units","source":"Annex C BIM Model B3.1(b)"},
+  {"id":"B3.2-a","description":"Project name and number","source":"Annex C BIM Model B3.2(a)"},
+  {"id":"B3.2-d","description":"Room number uniqueness and enclosure","source":"Annex C BIM Model B3.2(d)"},
+  {"id":"C1.4","description":"Revit warnings","source":"Annex C BIM Model C1.4"},
+  {"id":"AA-5.3","description":"Family names start AA-","source":"Annex A 5.3"},
+  {"id":"AA-5.5","description":"View naming format heuristic","source":"Annex A 5.5"},
+  {"id":"AA-5.2","description":"Annotation worksets discouraged","source":"Annex A 5.2"},
+  {"id":"AA-CAT","description":"CAT Code values where parameter exists","source":"Annex A 3.2; Annex C B3.1(d)"}
+ ],
+ "manualReview":["B3.1-a","B3.2-b","B3.2-c","B3.2-h","B3.2-k","B3.2-l","C1.5","C1.7","C2.3","C2.4","C2.6","LOD","AAMS"],
+ "limitations":"Automated rules are partial heuristics, not full certification; project-specific BEP, approved CAT/LOD matrices and evidence are required."
+}

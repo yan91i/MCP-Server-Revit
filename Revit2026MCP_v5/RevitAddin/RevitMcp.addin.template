@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>Revit MCP Bridge</Name>
+    <Assembly>__DLL_PATH__</Assembly>
+    <AddInId>5F43B6B1-6DAA-4E6A-99F7-3BCA0E87D9A2</AddInId>
+    <FullClassName>RevitMcp.BridgeApp</FullClassName>
+    <VendorId>YMCP</VendorId>
+    <VendorDescription>Local Revit MCP bridge</VendorDescription>
+  </AddIn>
+</RevitAddIns>

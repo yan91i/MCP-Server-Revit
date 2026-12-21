@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "LMnplaWVSpw=",
+  "success": true,
+  "projectFilePath": "D:\\Users\\LI_Y1\\Downloads\\Revit2026MCP_v5_Source\\Revit2026MCP_v5\\RevitAddin\\RevitMcp.csproj",
+  "expectedPackageFiles": [
+    "D:\\Users\\LI_Y1\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.31\\microsoft.windowsdesktop.app.ref.8.0.31.nupkg.sha512",
+    "D:\\Users\\LI_Y1\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.31\\microsoft.netcore.app.ref.8.0.31.nupkg.sha512",
+    "D:\\Users\\LI_Y1\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.31\\microsoft.aspnetcore.app.ref.8.0.31.nupkg.sha512"
+  ],
+  "logs": []
+}

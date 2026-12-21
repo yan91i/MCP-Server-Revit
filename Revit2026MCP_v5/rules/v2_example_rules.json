@@ -1,0 +1,1 @@
+{"rules":[{"id":"NAME-001","kind":"name_regex","category":"Walls","pattern":"^[A-Za-z0-9 _.-]+$"},{"id":"DATA-001","kind":"parameter_required","category":"Mechanical Equipment","parameter":"Mark"}]}
